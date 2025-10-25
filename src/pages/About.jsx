@@ -14,7 +14,7 @@ const About = () => {
 
       <input
         type="text"
-        placeholder="Search countries..."
+        placeholder="Search ..."
         className="search-input"
         value={searchTerm}
         onChange={(e) => setSearchTerm(e.target.value)}
