@@ -1,0 +1,101 @@
+[
+  {
+    "name": "Japan",
+    "capital": "Tokyo",
+    "population": "125.8 million",
+    "gdp": "4.3 trillion USD",
+    "area": "377,975 km²",
+    "language": "Japanese",
+    "currency": "Yen (JPY)",
+    "quote": "In every country, love is the language of peace.",
+    "flag": "https://flagcdn.com/w320/jp.png"
+  },
+  {
+    "name": "France",
+    "capital": "Paris",
+    "population": "67.4 million",
+    "gdp": "2.9 trillion USD",
+    "area": "643,801 km²",
+    "language": "French",
+    "currency": "Euro (EUR)",
+    "quote": "Liberté, égalité, fraternité – love is in our roots.",
+    "flag": "https://flagcdn.com/w320/fr.png"
+  },
+  {
+    "name": "Canada",
+    "capital": "Ottawa",
+    "population": "38.2 million",
+    "gdp": "2.2 trillion USD",
+    "area": "9,984,670 km²",
+    "language": "English, French",
+    "currency": "Canadian Dollar (CAD)",
+    "quote": "Love knows no borders, just like Canada’s heart.",
+    "flag": "https://flagcdn.com/w320/ca.png"
+  },
+  {
+    "name": "India",
+    "capital": "New Delhi",
+    "population": "1.4 billion",
+    "gdp": "3.7 trillion USD",
+    "area": "3,287,263 km²",
+    "language": "Hindi, English",
+    "currency": "Indian Rupee (INR)",
+    "quote": "Unity in diversity is the soul of India’s love.",
+    "flag": "https://flagcdn.com/w320/in.png"
+  },
+  {
+    "name": "Brazil",
+    "capital": "Brasília",
+    "population": "213 million",
+    "gdp": "2.0 trillion USD",
+    "area": "8,515,767 km²",
+    "language": "Portuguese",
+    "currency": "Brazilian Real (BRL)",
+    "quote": "In Brazil, love dances through every heartbeat.",
+    "flag": "https://flagcdn.com/w320/br.png"
+  },
+  {
+    "name": "Germany",
+    "capital": "Berlin",
+    "population": "83.2 million",
+    "gdp": "4.5 trillion USD",
+    "area": "357,386 km²",
+    "language": "German",
+    "currency": "Euro (EUR)",
+    "quote": "Love builds bridges stronger than walls.",
+    "flag": "https://flagcdn.com/w320/de.png"
+  },
+  {
+    "name": "Australia",
+    "capital": "Canberra",
+    "population": "25.7 million",
+    "gdp": "1.7 trillion USD",
+    "area": "7,692,024 km²",
+    "language": "English",
+    "currency": "Australian Dollar (AUD)",
+    "quote": "From the outback to the ocean, love is vast and free.",
+    "flag": "https://flagcdn.com/w320/au.png"
+  },
+  {
+    "name": "Italy",
+    "capital": "Rome",
+    "population": "59.1 million",
+    "gdp": "2.3 trillion USD",
+    "area": "301,340 km²",
+    "language": "Italian",
+    "currency": "Euro (EUR)",
+    "quote": "Where there is pasta, wine, and passion — there is love.",
+    "flag": "https://flagcdn.com/w320/it.png"
+  },
+  {
+    "name": "South Africa",
+    "capital": "Pretoria",
+    "population": "60 million",
+    "gdp": "399 billion USD",
+    "area": "1,221,037 km²",
+    "language": "11 official languages",
+    "currency": "South African Rand (ZAR)",
+    "quote": "Love thrives in the rainbow nation.",
+    "flag": "https://flagcdn.com/w320/za.png"
+  }
+]

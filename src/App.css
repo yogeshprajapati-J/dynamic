@@ -1,0 +1,248 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #121212;
+  color: #ffffff;
+}
+
+/* Header */
+.header {
+  background-color: #1f1f1f;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #333;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-link {
+  color: #cccccc;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #ffffff;
+}
+
+/* Main Content */
+.main-content {
+  padding: 2rem;
+}
+
+/* Hero Section */
+.hero-section {
+  padding: 4rem 2rem;
+  background-color: #121212;
+  color: #fff;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.grid {
+  display: grid;
+  gap: 2rem;
+}
+
+.grid-two-cols {
+  grid-template-columns: repeat(2, 1fr);
+  align-items: center;
+}
+
+.heading-xl {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.paragraph {
+  font-size: 1.125rem;
+  margin-bottom: 2rem;
+  color: #ccc;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-darken {
+  background-color: #1f1f1f;
+  color: #fff;
+  border: 1px solid #444;
+}
+
+.bg-white-box {
+  background-color: #ffffff10;
+  border-radius: 8px;
+  backdrop-filter: blur(5px);
+}
+
+/* Hero Image */
+.banner-image {
+  width: 100%;
+  max-width: 500px;
+}
+
+/* About Page */
+.about-page {
+  padding: 2rem;
+  background-color: #121212;
+  color: #eee;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.page-title {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #ba68c8;
+}
+
+.search-input {
+  display: block;
+  margin: 0 auto 2rem auto;
+  padding: 0.6rem 1rem;
+  font-size: 1rem;
+  width: 300px;
+  max-width: 90%;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background-color: #222;
+  color: #eee;
+  box-shadow: 0 0 5px #ba68c8;
+  transition: box-shadow 0.3s ease;
+}
+
+.search-input:focus {
+  box-shadow: 0 0 10px #ba68c8;
+}
+
+.countries-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.country-card {
+  background-color: #1c1c1c;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(186, 104, 200, 0.15);
+  text-align: center;
+  transition: transform 0.3s ease;
+  cursor: default;
+}
+
+.country-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(186, 104, 200, 0.3);
+}
+
+.country-flag {
+  width: 100px;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  box-shadow: 0 4px 10px rgba(186, 104, 200, 0.3);
+  object-fit: contain;
+}
+
+.country-name {
+  margin: 0.5rem 0;
+  color: #ba68c8;
+}
+
+.quote {
+  font-style: italic;
+  margin-top: 1rem;
+  color: #aaa;
+  border-left: 4px solid #ba68c8;
+  padding-left: 1rem;
+  font-size: 1rem;
+}
+
+/* Contact Page */
+.contact-page {
+  background-color: #0f0f0f;
+  color: #e0e0e0;
+  padding: 3rem 2rem;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contact-form {
+  background-color: #1c1c1c;
+  padding: 2rem;
+  border-radius: 12px;
+  max-width: 600px;
+  width: 100%;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form label {
+  margin-bottom: 0.5rem;
+  color: #ba68c8;
+  font-weight: 500;
+}
+
+.contact-form input,
+.contact-form textarea {
+  background-color: #2a2a2a;
+  color: #fff;
+  border: 1px solid #444;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+  resize: none;
+  transition: border-color 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #ba68c8;
+  outline: none;
+}
+
+.btn-submit {
+  background-color: #ba68c8;
+  color: #000;
+  font-weight: bold;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  align-self: flex-start;
+  transition: background-color 0.3s ease;
+}
+
+.btn-submit:hover {
+  background-color: #a052b0;
+}
